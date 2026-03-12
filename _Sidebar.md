@@ -1,5 +1,4 @@
 * [[Home]]
-* [[Sumário]]
   * [[1. Objetivo]]
     * [[1.1 Necessidade de Negócio]]
     * [[1.2 Visão Atual do Negócio (As Is)]]
