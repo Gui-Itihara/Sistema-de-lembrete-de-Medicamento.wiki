@@ -6,7 +6,7 @@
 
 Engenharia de Software<br>
 05P<br>
-Daniela Pereira da Silva
+Daniela Pereira da Silva<br>
 Guilherme Itihara
 
 <br><br><br><br><br><br><br>
