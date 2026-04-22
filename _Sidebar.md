@@ -14,7 +14,7 @@
     * [[3.6 Requisitos Não Funcionais]]
   * [[4. Modelos de Projeto]]
     * [[4.1 Diagrama de Sequência]]
-    * [[4.2 Diagrama de Componentes]]
+    * [[4.2 Diagrama de Classes]]
   * [[5. Modelos de Componentes]]
   * [[6. Arquitetura em Camadas]]
   * [[7. Modelo de Implantação]]
