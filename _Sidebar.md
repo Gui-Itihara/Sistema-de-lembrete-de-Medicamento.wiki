@@ -13,6 +13,7 @@
     * [[3.5 Requisitos Funcionais]]
     * [[3.6 Requisitos Não Funcionais]]
   * [[4. Modelos de Projeto]]
+    * [[3.1 Diagrama de Sequência]]
   * [[5. Modelos de Componentes]]
   * [[6. Arquitetura em Camadas]]
   * [[7. Modelo de Implantação]]
