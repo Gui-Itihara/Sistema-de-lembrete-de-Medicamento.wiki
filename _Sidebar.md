@@ -18,4 +18,4 @@
   * [[5. Modelos de Componentes]]
     * [[5.1 Diagrama de Componentes]]
   * [[6. Arquitetura em Camadas]]
-    * [[5.1 Especificação de Táticas e padrões de projeto e arquitetura para decisão de projeto]]
+ 
