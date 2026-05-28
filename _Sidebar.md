@@ -18,5 +18,6 @@
   * [[5. Modelos de Componentes]]
     * [[5.1 Diagrama de Componentes]]
   * [[6. Arquitetura em Camadas]]
+    * [[6.1 Diagrama de Componentes]]
   * [[7. Plano de Testes]]
  
